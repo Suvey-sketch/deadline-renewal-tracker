@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DeadlineTracker//EN
+BEGIN:VEVENT
+UID:0-20261210@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Renewal: Insurance policy renewal (Internal)
+DESCRIPTION:Owner: Finance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance policy renewal due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance policy renewal due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1-20261218@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Renewal: Office lease renewal (Internal)
+DESCRIPTION:Owner: Operations
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Office lease renewal due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Office lease renewal due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2-20261222@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Design Submission: Kitchen design submission (Rai Residence)
+DESCRIPTION:Owner: Design Team
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kitchen design submission due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kitchen design submission due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3-20270110@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Renewal: Software licence renewal (Internal)
+DESCRIPTION:Owner: IT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Software licence renewal due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Software licence renewal due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4-20270125@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Project Milestone: Build-out phase 2 kickoff (Lee Cafe)
+DESCRIPTION:Owner: Site Team
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build-out phase 2 kickoff due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build-out phase 2 kickoff due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5-20270302@deadline-tracker
+DTSTAMP:20261216T153503Z
+DTSTART;VALUE=DATE:20270302
+SUMMARY:Design Submission: Permit application (Smith Office)
+DESCRIPTION:Owner: Design Team
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Permit application due in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Permit application due in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
